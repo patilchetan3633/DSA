@@ -1,0 +1,6 @@
+// Wap to remove duplicate elements from an array
+
+let arr = [1, 2, 3, 4, 5, 1, 2, 3];
+
+let uniqueArr = [...new Set(arr)];  
+console.log(uniqueArr);  
